@@ -1,0 +1,83 @@
+{
+  "id": "hal-ozar",
+  "worldId": 4,
+  "name": "HAL Ozar Junior College",
+  "address": "HAL Township, Ozar, Nashik, Maharashtra",
+  "provenance": "reference_informed_temporary",
+  "provenanceNote": "Newly built 3D GLB model based on G.E.S. H.A.L. High School & Junior College township architecture (long cream-terracotta wing, central porch, science & lecture wings).",
+  "architecturalBasis": "Wide township academic building with warm cream plaster walls, terracotta-orange band trim, projected portico with twin stairs + ramp, chemistry/physics lab wing, and upper corridor.",
+  "missingReferencePhotos": [
+    "Front campus elevation from HAL Township main road",
+    "Main entrance porch and G.E.S. H.A.L. signage photo",
+    "Science laboratory wing and side veranda photos",
+    "Courtyard and assembly ground photos"
+  ],
+  "spec": {
+    "w": 24,
+    "d": 13,
+    "h": 10,
+    "floors": 2,
+    "doorWidth": 4.2,
+    "baseElevation": 0.48,
+    "facadeColorHex": 15588548,
+    "trimColorHex": 16708551,
+    "roofColorHex": 10105874,
+    "accentHex": "#f97316",
+    "glassTintHex": 3718648,
+    "roofStyle": "flat_parapet",
+    "hasRamp": true,
+    "hasPorchSteps": true,
+    "hasPortico": true,
+    "hasUpperFloorWalkable": true
+  },
+  "doors": [
+    {
+      "id": "hal_main_door",
+      "label": "HAL Ozar Main Entrance",
+      "localX": 0,
+      "localZ": 6.5,
+      "width": 4,
+      "height": 3.2,
+      "baseElevation": 0.48,
+      "wallYaw": 0,
+      "style": "double_wood"
+    },
+    {
+      "id": "hal_sci_door",
+      "label": "Science & React Prep Room Door",
+      "localX": 4.8,
+      "localZ": -0.4,
+      "width": 1.9,
+      "height": 2.6,
+      "baseElevation": 0.48,
+      "wallYaw": 1.5707963267948966,
+      "style": "single_panel"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "hal_atrium",
+      "name": "Junior College Foyer",
+      "floor": "Ground",
+      "description": "CET bulletin board and reception counter."
+    },
+    {
+      "id": "hal_lecture",
+      "name": "12th Science Lecture Hall",
+      "floor": "Ground",
+      "description": "Study benches and React/Next.js project whiteboard."
+    },
+    {
+      "id": "hal_scilab",
+      "name": "Physics & Chemistry Lab",
+      "floor": "Ground",
+      "description": "Apparatus benches, reagent racks, and lab terminal."
+    },
+    {
+      "id": "hal_upper",
+      "name": "1st Floor Library & Veranda",
+      "floor": "First",
+      "description": "Walkable upper floor study hall overlooking campus lawn."
+    }
+  ]
+}

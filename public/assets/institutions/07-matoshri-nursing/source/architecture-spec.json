@@ -1,0 +1,82 @@
+{
+  "id": "matoshri-nursing",
+  "worldId": 6,
+  "name": "Matoshri College of Nursing",
+  "address": "Eklahareshivar Shared Campus (West Wing), Nashik",
+  "provenance": "reference_informed_temporary",
+  "provenanceNote": "Newly built campus institution GLB model based on shared Matoshri Eklahareshivar campus layout. Front & clinical ward photographs needed.",
+  "architecturalBasis": "Two-story stone-and-teal healthcare academic building facing the inner Matoshri campus avenue, complete with ambulance-ready ramp + steps, reception, clinical demonstration ward with beds, and upper study corridor.",
+  "missingReferencePhotos": [
+    "Front exterior elevation photo of Matoshri College of Nursing block",
+    "Entrance porch, signage board, and wheelchair ramp photo",
+    "Clinical skills ward and lecture hall interior photos"
+  ],
+  "spec": {
+    "w": 18,
+    "d": 16,
+    "h": 9.6,
+    "floors": 2,
+    "doorWidth": 3.6,
+    "baseElevation": 0.44,
+    "facadeColorHex": 14279906,
+    "trimColorHex": 13433841,
+    "roofColorHex": 1013358,
+    "accentHex": "#14b8a6",
+    "glassTintHex": 3003583,
+    "roofStyle": "flat_parapet",
+    "hasRamp": true,
+    "hasPorchSteps": true,
+    "hasPortico": true,
+    "hasUpperFloorWalkable": true
+  },
+  "doors": [
+    {
+      "id": "nursing_main_door",
+      "label": "Nursing Wing Entrance",
+      "localX": 0,
+      "localZ": 8,
+      "width": 3.4,
+      "height": 3.1,
+      "baseElevation": 0.44,
+      "wallYaw": 0,
+      "style": "double_glass"
+    },
+    {
+      "id": "nursing_ward_door",
+      "label": "Clinical Ward Door",
+      "localX": -3.2,
+      "localZ": 0,
+      "width": 1.9,
+      "height": 2.6,
+      "baseElevation": 0.44,
+      "wallYaw": 1.5707963267948966,
+      "style": "single_panel"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "nursing_reception",
+      "name": "Nursing Reception Desk",
+      "floor": "Ground",
+      "description": "Campus healthcare directory and clinical timetable."
+    },
+    {
+      "id": "nursing_ward",
+      "name": "Clinical Demonstration Ward",
+      "floor": "Ground",
+      "description": "Practice hospital beds, vitals carts, and nursing charts."
+    },
+    {
+      "id": "nursing_class",
+      "name": "Anatomy Lecture Room",
+      "floor": "Ground",
+      "description": "Study benches and anatomy diagram whiteboard."
+    },
+    {
+      "id": "nursing_upper",
+      "name": "1st Floor Nursing Hall",
+      "floor": "First",
+      "description": "Walkable upper corridor with railing."
+    }
+  ]
+}

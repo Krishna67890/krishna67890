@@ -1,0 +1,82 @@
+{
+  "id": "matoshri-pharmacy",
+  "worldId": 6,
+  "name": "Matoshri College of Pharmacy",
+  "address": "Eklahareshivar Shared Campus (East Wing), Nashik",
+  "provenance": "reference_informed_temporary",
+  "provenanceNote": "Newly built campus institution GLB model based on shared Matoshri Eklahareshivar campus layout. Front elevation & lab photographs needed.",
+  "architecturalBasis": "Two-story stone-and-cobalt pharmaceutical sciences wing facing West across the campus quad, with portico stairs + ramp, pharmaceutics chemistry lab, dispensary counter, and walkable upper hall.",
+  "missingReferencePhotos": [
+    "Front exterior elevation photo of Matoshri College of Pharmacy block",
+    "Entrance portico, wall signage, and campus courtyard view",
+    "Pharmaceutical chemistry lab and dispensary interior photos"
+  ],
+  "spec": {
+    "w": 18,
+    "d": 16,
+    "h": 9.6,
+    "floors": 2,
+    "doorWidth": 3.6,
+    "baseElevation": 0.44,
+    "facadeColorHex": 14541805,
+    "trimColorHex": 14412542,
+    "roofColorHex": 1920728,
+    "accentHex": "#60a5fa",
+    "glassTintHex": 3900150,
+    "roofStyle": "flat_parapet",
+    "hasRamp": true,
+    "hasPorchSteps": true,
+    "hasPortico": true,
+    "hasUpperFloorWalkable": true
+  },
+  "doors": [
+    {
+      "id": "pharmacy_main_door",
+      "label": "Pharmacy Wing Entrance",
+      "localX": 0,
+      "localZ": 8,
+      "width": 3.4,
+      "height": 3.1,
+      "baseElevation": 0.44,
+      "wallYaw": 0,
+      "style": "double_glass"
+    },
+    {
+      "id": "pharmacy_lab_door",
+      "label": "Pharmaceutics Lab Door",
+      "localX": 3.2,
+      "localZ": 0,
+      "width": 1.9,
+      "height": 2.6,
+      "baseElevation": 0.44,
+      "wallYaw": 1.5707963267948966,
+      "style": "single_panel"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "pharm_reception",
+      "name": "Pharmacy Foyer & Dispensary",
+      "floor": "Ground",
+      "description": "Dispensing showcase counter and formulation notices."
+    },
+    {
+      "id": "pharm_lab",
+      "name": "Pharmaceutics Chemistry Lab",
+      "floor": "Ground",
+      "description": "Workbenches, reagent shelves, and glassware models."
+    },
+    {
+      "id": "pharm_class",
+      "name": "Pharmacology Seminar Room",
+      "floor": "Ground",
+      "description": "Academic desks and whiteboard."
+    },
+    {
+      "id": "pharm_upper",
+      "name": "1st Floor Research Corridor",
+      "floor": "First",
+      "description": "Walkable upper floor overlooking Matoshri Plaza."
+    }
+  ]
+}

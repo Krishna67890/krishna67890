@@ -1,0 +1,83 @@
+{
+  "id": "mcoerc",
+  "slug": "06-mcoerc-engineering",
+  "name": "Matoshri College of Engineering & Research Centre (MCOERC)",
+  "worldId": 6,
+  "provenance": "reference_informed_temporary",
+  "runtimeGlb": "/assets/institutions/06-mcoerc-engineering/runtime/model.glb",
+  "sourceGltf": "/assets/institutions/06-mcoerc-engineering/source/building-source.gltf",
+  "sourceSpec": "/assets/institutions/06-mcoerc-engineering/source/architecture-spec.json",
+  "glbBytes": 1468596,
+  "triangleCount": 15192,
+  "meshParts": [
+    "06-mcoerc-engineering_plinth_stone",
+    "06-mcoerc-engineering_interior_tile",
+    "06-mcoerc-engineering_trim_stone",
+    "06-mcoerc-engineering_roof_accent",
+    "06-mcoerc-engineering_metal_railings",
+    "06-mcoerc-engineering_facade_wall",
+    "06-mcoerc-engineering_reflective_glass",
+    "06-mcoerc-engineering_mullion_dark",
+    "06-mcoerc-engineering_lab_accent",
+    "06-mcoerc-engineering_wood_furnishings",
+    "06-mcoerc-engineering_screen_glow"
+  ],
+  "bounds": {
+    "min": [
+      -22.825,
+      -0.096,
+      -7.74
+    ],
+    "max": [
+      22.825,
+      16.42,
+      13.925
+    ]
+  },
+  "rooms": [
+    {
+      "id": "mcoerc_atrium",
+      "name": "Central Engineering Atrium",
+      "floor": "Ground",
+      "description": "Grand foyer, achievement board, and twin stair flight."
+    },
+    {
+      "id": "mcoerc_itlab",
+      "name": "IT Department Computer Lab",
+      "floor": "Ground",
+      "description": "Full-stack, Android Studio & Game Dev dual workstations."
+    },
+    {
+      "id": "mcoerc_library",
+      "name": "AI Research & Staff Wing",
+      "floor": "Ground",
+      "description": "Conference table, technical bookshelves, and research boards."
+    },
+    {
+      "id": "mcoerc_upper",
+      "name": "1st Floor Mezzanine Gallery",
+      "floor": "First",
+      "description": "Walkable upper corridor spanning all three bays."
+    }
+  ],
+  "doors": [
+    {
+      "id": "mcoerc_main_door",
+      "label": "MCOERC Grand Entrance"
+    },
+    {
+      "id": "mcoerc_it_door",
+      "label": "IT Lab Wing Door"
+    },
+    {
+      "id": "mcoerc_ai_door",
+      "label": "AI & Principal Wing Door"
+    }
+  ],
+  "missingReferencePhotos": [
+    "Direct front elevation of MCOERC main administrative & engineering block",
+    "Central entrance portico, emblem, and steps close-up",
+    "Side wing corridors, inner courtyard/quad, and rooftop dome/parapet view",
+    "IT Department computer lab, library, and seminar hall interiors"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "spectrum",
+  "slug": "03-spectrum-classes",
+  "name": "Spectrum Classes",
+  "worldId": 3,
+  "provenance": "reference_informed_temporary",
+  "runtimeGlb": "/assets/institutions/03-spectrum-classes/runtime/model.glb",
+  "sourceGltf": "/assets/institutions/03-spectrum-classes/source/building-source.gltf",
+  "sourceSpec": "/assets/institutions/03-spectrum-classes/source/architecture-spec.json",
+  "glbBytes": 622864,
+  "triangleCount": 6384,
+  "meshParts": [
+    "03-spectrum-classes_plinth_stone",
+    "03-spectrum-classes_interior_tile",
+    "03-spectrum-classes_trim_stone",
+    "03-spectrum-classes_roof_accent",
+    "03-spectrum-classes_metal_railings",
+    "03-spectrum-classes_facade_wall",
+    "03-spectrum-classes_reflective_glass",
+    "03-spectrum-classes_mullion_dark",
+    "03-spectrum-classes_lab_accent",
+    "03-spectrum-classes_wood_furnishings",
+    "03-spectrum-classes_screen_glow"
+  ],
+  "bounds": {
+    "min": [
+      -9.825,
+      -0.099,
+      -6.74
+    ],
+    "max": [
+      9.825,
+      13.42,
+      12.925
+    ]
+  },
+  "rooms": [
+    {
+      "id": "spec_reception",
+      "name": "Counseling & Reception Desk",
+      "floor": "Ground",
+      "description": "Admissions counter and schedule bulletin."
+    },
+    {
+      "id": "spec_lecture",
+      "name": "11th Std Physics & Maths Hall",
+      "floor": "Ground",
+      "description": "Tiered study benches and wide marker whiteboard."
+    },
+    {
+      "id": "spec_study",
+      "name": "JavaScript & Doubt Corner",
+      "floor": "Ground",
+      "description": "Quiet desk cluster with self-study references."
+    },
+    {
+      "id": "spec_upper",
+      "name": "2nd Floor Lecture Gallery",
+      "floor": "First",
+      "description": "Walkable upper floor reached by internal stairwell."
+    }
+  ],
+  "doors": [
+    {
+      "id": "spec_main_door",
+      "label": "Spectrum Entrance Doors"
+    },
+    {
+      "id": "spec_study_door",
+      "label": "Doubt & Study Room Door"
+    }
+  ],
+  "missingReferencePhotos": [
+    "Confirmed Nashik branch front street photo",
+    "Building fascia signage & staircase lobby photo",
+    "Lecture hall seating and whiteboard layout photo"
+  ]
+}

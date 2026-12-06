@@ -1,0 +1,83 @@
+{
+  "id": "kk-wagh",
+  "worldId": 2,
+  "name": "K.K. Wagh English Medium School",
+  "address": "Wadala Shivar, DGP Nagar-1, Nashik, Maharashtra",
+  "provenance": "reference_informed_temporary",
+  "provenanceNote": "Newly built 3D GLB model informed by DGP Nagar campus records (multi-story institutional wing, veranda corridors, computer lab & assembly porch).",
+  "architecturalBasis": "Three-story brick-terracotta and cream-plaster institutional facade with prominent portico pillars, wide front steps + ramp, side-lit classrooms, computer lab, and principal office.",
+  "missingReferencePhotos": [
+    "Full front elevation from DGP Nagar approach road",
+    "Main entrance steps, porch columns, and institution crest/board",
+    "Rear courtyard / sports ground wing elevation",
+    "Computer lab and standard classroom interiors"
+  ],
+  "spec": {
+    "w": 22,
+    "d": 13,
+    "h": 10.6,
+    "floors": 3,
+    "doorWidth": 4,
+    "baseElevation": 0.48,
+    "facadeColorHex": 13132870,
+    "trimColorHex": 14870768,
+    "roofColorHex": 1981066,
+    "accentHex": "#38bdf8",
+    "glassTintHex": 6333946,
+    "roofStyle": "flat_parapet",
+    "hasRamp": true,
+    "hasPorchSteps": true,
+    "hasPortico": true,
+    "hasUpperFloorWalkable": true
+  },
+  "doors": [
+    {
+      "id": "kkw_main_door",
+      "label": "K.K. Wagh Main Entrance",
+      "localX": 0,
+      "localZ": 6.5,
+      "width": 3.8,
+      "height": 3.2,
+      "baseElevation": 0.48,
+      "wallYaw": 0,
+      "style": "double_glass"
+    },
+    {
+      "id": "kkw_lab_door",
+      "label": "Computer Lab Door",
+      "localX": 4.2,
+      "localZ": -0.4,
+      "width": 1.9,
+      "height": 2.6,
+      "baseElevation": 0.48,
+      "wallYaw": 1.5707963267948966,
+      "style": "single_panel"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "kkw_atrium",
+      "name": "Reception & Honors Hall",
+      "floor": "Ground",
+      "description": "Trophy display, principal office window, and central stairs."
+    },
+    {
+      "id": "kkw_class10",
+      "name": "Class 10 Board Classroom",
+      "floor": "Ground",
+      "description": "Rows of dual desks and Class 10 chalkboard."
+    },
+    {
+      "id": "kkw_complab",
+      "name": "HTML & CSS Computer Lab",
+      "floor": "Ground",
+      "description": "Desktop workstations where web development began after 10th."
+    },
+    {
+      "id": "kkw_upper",
+      "name": "First Floor Corridor & Hall",
+      "floor": "First",
+      "description": "Upper classroom gallery with balustrade overlooking veranda."
+    }
+  ]
+}

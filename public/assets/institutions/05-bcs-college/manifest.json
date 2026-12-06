@@ -1,0 +1,78 @@
+{
+  "id": "bcs-college",
+  "slug": "05-bcs-college",
+  "name": "BCS College (4-Month Chapter)",
+  "worldId": 5,
+  "provenance": "reference_informed_temporary",
+  "runtimeGlb": "/assets/institutions/05-bcs-college/runtime/model.glb",
+  "sourceGltf": "/assets/institutions/05-bcs-college/source/building-source.gltf",
+  "sourceSpec": "/assets/institutions/05-bcs-college/source/architecture-spec.json",
+  "glbBytes": 622760,
+  "triangleCount": 6384,
+  "meshParts": [
+    "05-bcs-college_plinth_stone",
+    "05-bcs-college_interior_tile",
+    "05-bcs-college_trim_stone",
+    "05-bcs-college_roof_accent",
+    "05-bcs-college_metal_railings",
+    "05-bcs-college_facade_wall",
+    "05-bcs-college_reflective_glass",
+    "05-bcs-college_mullion_dark",
+    "05-bcs-college_lab_accent",
+    "05-bcs-college_wood_furnishings",
+    "05-bcs-college_screen_glow"
+  ],
+  "bounds": {
+    "min": [
+      -9.825,
+      -0.098,
+      -6.74
+    ],
+    "max": [
+      9.825,
+      12.62,
+      12.925
+    ]
+  },
+  "rooms": [
+    {
+      "id": "bcs_lobby",
+      "name": "Counseling & Lobby",
+      "floor": "Ground",
+      "description": "Academic redirection desk and campus bulletin."
+    },
+    {
+      "id": "bcs_cslab",
+      "name": "BCS Computer Lab",
+      "floor": "Ground",
+      "description": "Workstations and whiteboard mapping engineering goals."
+    },
+    {
+      "id": "bcs_seminar",
+      "name": "Seminar Classroom",
+      "floor": "Ground",
+      "description": "Desks and career decision discussion area."
+    },
+    {
+      "id": "bcs_upper",
+      "name": "First Floor Study Deck",
+      "floor": "First",
+      "description": "Stairwell mezzanine overlooking the courtyard pavilion."
+    }
+  ],
+  "doors": [
+    {
+      "id": "bcs_main_door",
+      "label": "BCS College Glass Doors"
+    },
+    {
+      "id": "bcs_lab_door",
+      "label": "BCS CS Lab Door"
+    }
+  ],
+  "missingReferencePhotos": [
+    "Confirmed BCS College front facade photo",
+    "Main entrance board and campus gate photo",
+    "Computer science lab and seminar classroom photos"
+  ]
+}

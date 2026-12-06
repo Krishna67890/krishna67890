@@ -1,0 +1,94 @@
+{
+  "id": "mcoerc",
+  "worldId": 6,
+  "name": "Matoshri College of Engineering & Research Centre (MCOERC)",
+  "address": "Eklahareshivar, Off Nashik–Aurangabad Highway, Nashik",
+  "provenance": "reference_informed_temporary",
+  "provenanceNote": "Newly built multi-story stone-and-glass campus main block GLB informed by MCOERC Eklahareshivar campus overview. Detailed elevation photos needed for exact facade trim.",
+  "architecturalBasis": "Grand three-story institutional engineering complex with central double-height columned portico, flanked left/right departmental wings, grand stone steps + wheelchair ramp, IT labs, library wing, and walkable 1st-floor gallery.",
+  "missingReferencePhotos": [
+    "Direct front elevation of MCOERC main administrative & engineering block",
+    "Central entrance portico, emblem, and steps close-up",
+    "Side wing corridors, inner courtyard/quad, and rooftop dome/parapet view",
+    "IT Department computer lab, library, and seminar hall interiors"
+  ],
+  "spec": {
+    "w": 44,
+    "d": 14,
+    "h": 13.2,
+    "floors": 3,
+    "doorWidth": 5,
+    "baseElevation": 0.55,
+    "facadeColorHex": 14275269,
+    "trimColorHex": 13761253,
+    "roofColorHex": 413243,
+    "accentHex": "#10b981",
+    "glassTintHex": 3003583,
+    "roofStyle": "flat_parapet",
+    "hasRamp": true,
+    "hasPorchSteps": true,
+    "hasPortico": true,
+    "hasUpperFloorWalkable": true
+  },
+  "doors": [
+    {
+      "id": "mcoerc_main_door",
+      "label": "MCOERC Grand Entrance",
+      "localX": 0,
+      "localZ": 7,
+      "width": 4.8,
+      "height": 3.4,
+      "baseElevation": 0.55,
+      "wallYaw": 0,
+      "style": "double_glass"
+    },
+    {
+      "id": "mcoerc_it_door",
+      "label": "IT Lab Wing Door",
+      "localX": -9.5,
+      "localZ": 0,
+      "width": 2.2,
+      "height": 2.8,
+      "baseElevation": 0.55,
+      "wallYaw": 1.5707963267948966,
+      "style": "double_wood"
+    },
+    {
+      "id": "mcoerc_ai_door",
+      "label": "AI & Principal Wing Door",
+      "localX": 9.5,
+      "localZ": 0,
+      "width": 2.2,
+      "height": 2.8,
+      "baseElevation": 0.55,
+      "wallYaw": 1.5707963267948966,
+      "style": "double_wood"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "mcoerc_atrium",
+      "name": "Central Engineering Atrium",
+      "floor": "Ground",
+      "description": "Grand foyer, achievement board, and twin stair flight."
+    },
+    {
+      "id": "mcoerc_itlab",
+      "name": "IT Department Computer Lab",
+      "floor": "Ground",
+      "description": "Full-stack, Android Studio & Game Dev dual workstations."
+    },
+    {
+      "id": "mcoerc_library",
+      "name": "AI Research & Staff Wing",
+      "floor": "Ground",
+      "description": "Conference table, technical bookshelves, and research boards."
+    },
+    {
+      "id": "mcoerc_upper",
+      "name": "1st Floor Mezzanine Gallery",
+      "floor": "First",
+      "description": "Walkable upper corridor spanning all three bays."
+    }
+  ]
+}

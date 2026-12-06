@@ -1,0 +1,79 @@
+{
+  "id": "hal-ozar",
+  "slug": "04-hal-ozar-college",
+  "name": "HAL Ozar Junior College",
+  "worldId": 4,
+  "provenance": "reference_informed_temporary",
+  "runtimeGlb": "/assets/institutions/04-hal-ozar-college/runtime/model.glb",
+  "sourceGltf": "/assets/institutions/04-hal-ozar-college/source/building-source.gltf",
+  "sourceSpec": "/assets/institutions/04-hal-ozar-college/source/architecture-spec.json",
+  "glbBytes": 680488,
+  "triangleCount": 6984,
+  "meshParts": [
+    "04-hal-ozar-college_plinth_stone",
+    "04-hal-ozar-college_interior_tile",
+    "04-hal-ozar-college_trim_stone",
+    "04-hal-ozar-college_roof_accent",
+    "04-hal-ozar-college_metal_railings",
+    "04-hal-ozar-college_facade_wall",
+    "04-hal-ozar-college_reflective_glass",
+    "04-hal-ozar-college_mullion_dark",
+    "04-hal-ozar-college_lab_accent",
+    "04-hal-ozar-college_wood_furnishings",
+    "04-hal-ozar-college_screen_glow"
+  ],
+  "bounds": {
+    "min": [
+      -12.825,
+      -0.097,
+      -7.24
+    ],
+    "max": [
+      12.825,
+      13.22,
+      13.425
+    ]
+  },
+  "rooms": [
+    {
+      "id": "hal_atrium",
+      "name": "Junior College Foyer",
+      "floor": "Ground",
+      "description": "CET bulletin board and reception counter."
+    },
+    {
+      "id": "hal_lecture",
+      "name": "12th Science Lecture Hall",
+      "floor": "Ground",
+      "description": "Study benches and React/Next.js project whiteboard."
+    },
+    {
+      "id": "hal_scilab",
+      "name": "Physics & Chemistry Lab",
+      "floor": "Ground",
+      "description": "Apparatus benches, reagent racks, and lab terminal."
+    },
+    {
+      "id": "hal_upper",
+      "name": "1st Floor Library & Veranda",
+      "floor": "First",
+      "description": "Walkable upper floor study hall overlooking campus lawn."
+    }
+  ],
+  "doors": [
+    {
+      "id": "hal_main_door",
+      "label": "HAL Ozar Main Entrance"
+    },
+    {
+      "id": "hal_sci_door",
+      "label": "Science & React Prep Room Door"
+    }
+  ],
+  "missingReferencePhotos": [
+    "Front campus elevation from HAL Township main road",
+    "Main entrance porch and G.E.S. H.A.L. signage photo",
+    "Science laboratory wing and side veranda photos",
+    "Courtyard and assembly ground photos"
+  ]
+}

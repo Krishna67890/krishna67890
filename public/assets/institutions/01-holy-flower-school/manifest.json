@@ -1,0 +1,79 @@
+{
+  "id": "holy-flower",
+  "slug": "01-holy-flower-school",
+  "name": "Holy Flower English Medium School",
+  "worldId": 1,
+  "provenance": "reference_informed_temporary",
+  "runtimeGlb": "/assets/institutions/01-holy-flower-school/runtime/model.glb",
+  "sourceGltf": "/assets/institutions/01-holy-flower-school/source/building-source.gltf",
+  "sourceSpec": "/assets/institutions/01-holy-flower-school/source/architecture-spec.json",
+  "glbBytes": 604508,
+  "triangleCount": 6192,
+  "meshParts": [
+    "01-holy-flower-school_plinth_stone",
+    "01-holy-flower-school_interior_tile",
+    "01-holy-flower-school_trim_stone",
+    "01-holy-flower-school_roof_accent",
+    "01-holy-flower-school_metal_railings",
+    "01-holy-flower-school_facade_wall",
+    "01-holy-flower-school_reflective_glass",
+    "01-holy-flower-school_mullion_dark",
+    "01-holy-flower-school_lab_accent",
+    "01-holy-flower-school_wood_furnishings",
+    "01-holy-flower-school_screen_glow"
+  ],
+  "bounds": {
+    "min": [
+      -9.825,
+      -0.098,
+      -6.74
+    ],
+    "max": [
+      9.825,
+      11.417,
+      12.925
+    ]
+  },
+  "rooms": [
+    {
+      "id": "hf_foyer",
+      "name": "Reception Foyer & Stairs",
+      "floor": "Ground",
+      "description": "Welcome desk, notice pinboard, and staircase to upper classrooms."
+    },
+    {
+      "id": "hf_class",
+      "name": "Primary Classroom (Std 1–3)",
+      "floor": "Ground",
+      "description": "Wooden school desks, green chalkboard, and wall charts."
+    },
+    {
+      "id": "hf_library",
+      "name": "Reading & Computer Corner",
+      "floor": "Ground",
+      "description": "Storybook shelves and starter computer stations."
+    },
+    {
+      "id": "hf_upper",
+      "name": "1st Floor Activity Gallery",
+      "floor": "First",
+      "description": "Balcony overlook and upper assembly corridor."
+    }
+  ],
+  "doors": [
+    {
+      "id": "hf_main_door",
+      "label": "Main School Entrance"
+    },
+    {
+      "id": "hf_lib_door",
+      "label": "Library & Activity Room Door"
+    }
+  ],
+  "missingReferencePhotos": [
+    "Street-side front elevation photo from Jail Road gate",
+    "Compound entrance archway and nameboard close-up",
+    "Courtyard/playground side view and upper-floor balcony",
+    "Classroom and school library interior photos"
+  ]
+}

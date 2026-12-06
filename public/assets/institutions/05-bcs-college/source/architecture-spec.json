@@ -1,0 +1,82 @@
+{
+  "id": "bcs-college",
+  "worldId": 5,
+  "name": "BCS College (4-Month Chapter)",
+  "address": "Central Nashik Corridor (Confirm Exact Campus in Map)",
+  "provenance": "reference_informed_temporary",
+  "provenanceNote": "Newly built modular CS college GLB placeholder awaiting user confirmation of specific BCS college campus name and exterior photographs.",
+  "architecturalBasis": "Modern violet-slate urban computer science block with cantilevered glass entry canopy, reception lobby, server/computer lab, seminar room, and walkable upper mezzanine.",
+  "missingReferencePhotos": [
+    "Confirmed BCS College front facade photo",
+    "Main entrance board and campus gate photo",
+    "Computer science lab and seminar classroom photos"
+  ],
+  "spec": {
+    "w": 18,
+    "d": 12,
+    "h": 9.4,
+    "floors": 2,
+    "doorWidth": 3.8,
+    "baseElevation": 0.4,
+    "facadeColorHex": 14208240,
+    "trimColorHex": 15984895,
+    "roofColorHex": 4988309,
+    "accentHex": "#a855f7",
+    "glassTintHex": 8490232,
+    "roofStyle": "modern_canopy",
+    "hasRamp": true,
+    "hasPorchSteps": true,
+    "hasPortico": true,
+    "hasUpperFloorWalkable": true
+  },
+  "doors": [
+    {
+      "id": "bcs_main_door",
+      "label": "BCS College Glass Doors",
+      "localX": 0,
+      "localZ": 6,
+      "width": 3.6,
+      "height": 3.1,
+      "baseElevation": 0.4,
+      "wallYaw": 0,
+      "style": "double_glass"
+    },
+    {
+      "id": "bcs_lab_door",
+      "label": "BCS CS Lab Door",
+      "localX": -3.2,
+      "localZ": -0.2,
+      "width": 1.8,
+      "height": 2.6,
+      "baseElevation": 0.4,
+      "wallYaw": 1.5707963267948966,
+      "style": "single_panel"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "bcs_lobby",
+      "name": "Counseling & Lobby",
+      "floor": "Ground",
+      "description": "Academic redirection desk and campus bulletin."
+    },
+    {
+      "id": "bcs_cslab",
+      "name": "BCS Computer Lab",
+      "floor": "Ground",
+      "description": "Workstations and whiteboard mapping engineering goals."
+    },
+    {
+      "id": "bcs_seminar",
+      "name": "Seminar Classroom",
+      "floor": "Ground",
+      "description": "Desks and career decision discussion area."
+    },
+    {
+      "id": "bcs_upper",
+      "name": "First Floor Study Deck",
+      "floor": "First",
+      "description": "Stairwell mezzanine overlooking the courtyard pavilion."
+    }
+  ]
+}

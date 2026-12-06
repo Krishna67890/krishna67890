@@ -1,0 +1,79 @@
+{
+  "id": "kk-wagh",
+  "slug": "02-kk-wagh-school",
+  "name": "K.K. Wagh English Medium School",
+  "worldId": 2,
+  "provenance": "reference_informed_temporary",
+  "runtimeGlb": "/assets/institutions/02-kk-wagh-school/runtime/model.glb",
+  "sourceGltf": "/assets/institutions/02-kk-wagh-school/source/building-source.gltf",
+  "sourceSpec": "/assets/institutions/02-kk-wagh-school/source/architecture-spec.json",
+  "glbBytes": 666620,
+  "triangleCount": 6840,
+  "meshParts": [
+    "02-kk-wagh-school_plinth_stone",
+    "02-kk-wagh-school_interior_tile",
+    "02-kk-wagh-school_trim_stone",
+    "02-kk-wagh-school_roof_accent",
+    "02-kk-wagh-school_metal_railings",
+    "02-kk-wagh-school_facade_wall",
+    "02-kk-wagh-school_reflective_glass",
+    "02-kk-wagh-school_mullion_dark",
+    "02-kk-wagh-school_lab_accent",
+    "02-kk-wagh-school_wood_furnishings",
+    "02-kk-wagh-school_screen_glow"
+  ],
+  "bounds": {
+    "min": [
+      -11.825,
+      -0.097,
+      -7.24
+    ],
+    "max": [
+      11.825,
+      13.82,
+      13.425
+    ]
+  },
+  "rooms": [
+    {
+      "id": "kkw_atrium",
+      "name": "Reception & Honors Hall",
+      "floor": "Ground",
+      "description": "Trophy display, principal office window, and central stairs."
+    },
+    {
+      "id": "kkw_class10",
+      "name": "Class 10 Board Classroom",
+      "floor": "Ground",
+      "description": "Rows of dual desks and Class 10 chalkboard."
+    },
+    {
+      "id": "kkw_complab",
+      "name": "HTML & CSS Computer Lab",
+      "floor": "Ground",
+      "description": "Desktop workstations where web development began after 10th."
+    },
+    {
+      "id": "kkw_upper",
+      "name": "First Floor Corridor & Hall",
+      "floor": "First",
+      "description": "Upper classroom gallery with balustrade overlooking veranda."
+    }
+  ],
+  "doors": [
+    {
+      "id": "kkw_main_door",
+      "label": "K.K. Wagh Main Entrance"
+    },
+    {
+      "id": "kkw_lab_door",
+      "label": "Computer Lab Door"
+    }
+  ],
+  "missingReferencePhotos": [
+    "Full front elevation from DGP Nagar approach road",
+    "Main entrance steps, porch columns, and institution crest/board",
+    "Rear courtyard / sports ground wing elevation",
+    "Computer lab and standard classroom interiors"
+  ]
+}

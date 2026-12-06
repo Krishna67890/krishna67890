@@ -1,0 +1,640 @@
+{
+  "generatedAt": "2026-12-06T10:29:03.570Z",
+  "totalInstitutions": 8,
+  "institutions": [
+    {
+      "id": "holy-flower",
+      "slug": "01-holy-flower-school",
+      "name": "Holy Flower English Medium School",
+      "worldId": 1,
+      "provenance": "reference_informed_temporary",
+      "runtimeGlb": "/assets/institutions/01-holy-flower-school/runtime/model.glb",
+      "sourceGltf": "/assets/institutions/01-holy-flower-school/source/building-source.gltf",
+      "sourceSpec": "/assets/institutions/01-holy-flower-school/source/architecture-spec.json",
+      "glbBytes": 604508,
+      "triangleCount": 6192,
+      "meshParts": [
+        "01-holy-flower-school_plinth_stone",
+        "01-holy-flower-school_interior_tile",
+        "01-holy-flower-school_trim_stone",
+        "01-holy-flower-school_roof_accent",
+        "01-holy-flower-school_metal_railings",
+        "01-holy-flower-school_facade_wall",
+        "01-holy-flower-school_reflective_glass",
+        "01-holy-flower-school_mullion_dark",
+        "01-holy-flower-school_lab_accent",
+        "01-holy-flower-school_wood_furnishings",
+        "01-holy-flower-school_screen_glow"
+      ],
+      "bounds": {
+        "min": [
+          -9.825,
+          -0.098,
+          -6.74
+        ],
+        "max": [
+          9.825,
+          11.417,
+          12.925
+        ]
+      },
+      "rooms": [
+        {
+          "id": "hf_foyer",
+          "name": "Reception Foyer & Stairs",
+          "floor": "Ground",
+          "description": "Welcome desk, notice pinboard, and staircase to upper classrooms."
+        },
+        {
+          "id": "hf_class",
+          "name": "Primary Classroom (Std 1–3)",
+          "floor": "Ground",
+          "description": "Wooden school desks, green chalkboard, and wall charts."
+        },
+        {
+          "id": "hf_library",
+          "name": "Reading & Computer Corner",
+          "floor": "Ground",
+          "description": "Storybook shelves and starter computer stations."
+        },
+        {
+          "id": "hf_upper",
+          "name": "1st Floor Activity Gallery",
+          "floor": "First",
+          "description": "Balcony overlook and upper assembly corridor."
+        }
+      ],
+      "doors": [
+        {
+          "id": "hf_main_door",
+          "label": "Main School Entrance"
+        },
+        {
+          "id": "hf_lib_door",
+          "label": "Library & Activity Room Door"
+        }
+      ],
+      "missingReferencePhotos": [
+        "Street-side front elevation photo from Jail Road gate",
+        "Compound entrance archway and nameboard close-up",
+        "Courtyard/playground side view and upper-floor balcony",
+        "Classroom and school library interior photos"
+      ]
+    },
+    {
+      "id": "kk-wagh",
+      "slug": "02-kk-wagh-school",
+      "name": "K.K. Wagh English Medium School",
+      "worldId": 2,
+      "provenance": "reference_informed_temporary",
+      "runtimeGlb": "/assets/institutions/02-kk-wagh-school/runtime/model.glb",
+      "sourceGltf": "/assets/institutions/02-kk-wagh-school/source/building-source.gltf",
+      "sourceSpec": "/assets/institutions/02-kk-wagh-school/source/architecture-spec.json",
+      "glbBytes": 666620,
+      "triangleCount": 6840,
+      "meshParts": [
+        "02-kk-wagh-school_plinth_stone",
+        "02-kk-wagh-school_interior_tile",
+        "02-kk-wagh-school_trim_stone",
+        "02-kk-wagh-school_roof_accent",
+        "02-kk-wagh-school_metal_railings",
+        "02-kk-wagh-school_facade_wall",
+        "02-kk-wagh-school_reflective_glass",
+        "02-kk-wagh-school_mullion_dark",
+        "02-kk-wagh-school_lab_accent",
+        "02-kk-wagh-school_wood_furnishings",
+        "02-kk-wagh-school_screen_glow"
+      ],
+      "bounds": {
+        "min": [
+          -11.825,
+          -0.097,
+          -7.24
+        ],
+        "max": [
+          11.825,
+          13.82,
+          13.425
+        ]
+      },
+      "rooms": [
+        {
+          "id": "kkw_atrium",
+          "name": "Reception & Honors Hall",
+          "floor": "Ground",
+          "description": "Trophy display, principal office window, and central stairs."
+        },
+        {
+          "id": "kkw_class10",
+          "name": "Class 10 Board Classroom",
+          "floor": "Ground",
+          "description": "Rows of dual desks and Class 10 chalkboard."
+        },
+        {
+          "id": "kkw_complab",
+          "name": "HTML & CSS Computer Lab",
+          "floor": "Ground",
+          "description": "Desktop workstations where web development began after 10th."
+        },
+        {
+          "id": "kkw_upper",
+          "name": "First Floor Corridor & Hall",
+          "floor": "First",
+          "description": "Upper classroom gallery with balustrade overlooking veranda."
+        }
+      ],
+      "doors": [
+        {
+          "id": "kkw_main_door",
+          "label": "K.K. Wagh Main Entrance"
+        },
+        {
+          "id": "kkw_lab_door",
+          "label": "Computer Lab Door"
+        }
+      ],
+      "missingReferencePhotos": [
+        "Full front elevation from DGP Nagar approach road",
+        "Main entrance steps, porch columns, and institution crest/board",
+        "Rear courtyard / sports ground wing elevation",
+        "Computer lab and standard classroom interiors"
+      ]
+    },
+    {
+      "id": "spectrum",
+      "slug": "03-spectrum-classes",
+      "name": "Spectrum Classes",
+      "worldId": 3,
+      "provenance": "reference_informed_temporary",
+      "runtimeGlb": "/assets/institutions/03-spectrum-classes/runtime/model.glb",
+      "sourceGltf": "/assets/institutions/03-spectrum-classes/source/building-source.gltf",
+      "sourceSpec": "/assets/institutions/03-spectrum-classes/source/architecture-spec.json",
+      "glbBytes": 622864,
+      "triangleCount": 6384,
+      "meshParts": [
+        "03-spectrum-classes_plinth_stone",
+        "03-spectrum-classes_interior_tile",
+        "03-spectrum-classes_trim_stone",
+        "03-spectrum-classes_roof_accent",
+        "03-spectrum-classes_metal_railings",
+        "03-spectrum-classes_facade_wall",
+        "03-spectrum-classes_reflective_glass",
+        "03-spectrum-classes_mullion_dark",
+        "03-spectrum-classes_lab_accent",
+        "03-spectrum-classes_wood_furnishings",
+        "03-spectrum-classes_screen_glow"
+      ],
+      "bounds": {
+        "min": [
+          -9.825,
+          -0.099,
+          -6.74
+        ],
+        "max": [
+          9.825,
+          13.42,
+          12.925
+        ]
+      },
+      "rooms": [
+        {
+          "id": "spec_reception",
+          "name": "Counseling & Reception Desk",
+          "floor": "Ground",
+          "description": "Admissions counter and schedule bulletin."
+        },
+        {
+          "id": "spec_lecture",
+          "name": "11th Std Physics & Maths Hall",
+          "floor": "Ground",
+          "description": "Tiered study benches and wide marker whiteboard."
+        },
+        {
+          "id": "spec_study",
+          "name": "JavaScript & Doubt Corner",
+          "floor": "Ground",
+          "description": "Quiet desk cluster with self-study references."
+        },
+        {
+          "id": "spec_upper",
+          "name": "2nd Floor Lecture Gallery",
+          "floor": "First",
+          "description": "Walkable upper floor reached by internal stairwell."
+        }
+      ],
+      "doors": [
+        {
+          "id": "spec_main_door",
+          "label": "Spectrum Entrance Doors"
+        },
+        {
+          "id": "spec_study_door",
+          "label": "Doubt & Study Room Door"
+        }
+      ],
+      "missingReferencePhotos": [
+        "Confirmed Nashik branch front street photo",
+        "Building fascia signage & staircase lobby photo",
+        "Lecture hall seating and whiteboard layout photo"
+      ]
+    },
+    {
+      "id": "hal-ozar",
+      "slug": "04-hal-ozar-college",
+      "name": "HAL Ozar Junior College",
+      "worldId": 4,
+      "provenance": "reference_informed_temporary",
+      "runtimeGlb": "/assets/institutions/04-hal-ozar-college/runtime/model.glb",
+      "sourceGltf": "/assets/institutions/04-hal-ozar-college/source/building-source.gltf",
+      "sourceSpec": "/assets/institutions/04-hal-ozar-college/source/architecture-spec.json",
+      "glbBytes": 680488,
+      "triangleCount": 6984,
+      "meshParts": [
+        "04-hal-ozar-college_plinth_stone",
+        "04-hal-ozar-college_interior_tile",
+        "04-hal-ozar-college_trim_stone",
+        "04-hal-ozar-college_roof_accent",
+        "04-hal-ozar-college_metal_railings",
+        "04-hal-ozar-college_facade_wall",
+        "04-hal-ozar-college_reflective_glass",
+        "04-hal-ozar-college_mullion_dark",
+        "04-hal-ozar-college_lab_accent",
+        "04-hal-ozar-college_wood_furnishings",
+        "04-hal-ozar-college_screen_glow"
+      ],
+      "bounds": {
+        "min": [
+          -12.825,
+          -0.097,
+          -7.24
+        ],
+        "max": [
+          12.825,
+          13.22,
+          13.425
+        ]
+      },
+      "rooms": [
+        {
+          "id": "hal_atrium",
+          "name": "Junior College Foyer",
+          "floor": "Ground",
+          "description": "CET bulletin board and reception counter."
+        },
+        {
+          "id": "hal_lecture",
+          "name": "12th Science Lecture Hall",
+          "floor": "Ground",
+          "description": "Study benches and React/Next.js project whiteboard."
+        },
+        {
+          "id": "hal_scilab",
+          "name": "Physics & Chemistry Lab",
+          "floor": "Ground",
+          "description": "Apparatus benches, reagent racks, and lab terminal."
+        },
+        {
+          "id": "hal_upper",
+          "name": "1st Floor Library & Veranda",
+          "floor": "First",
+          "description": "Walkable upper floor study hall overlooking campus lawn."
+        }
+      ],
+      "doors": [
+        {
+          "id": "hal_main_door",
+          "label": "HAL Ozar Main Entrance"
+        },
+        {
+          "id": "hal_sci_door",
+          "label": "Science & React Prep Room Door"
+        }
+      ],
+      "missingReferencePhotos": [
+        "Front campus elevation from HAL Township main road",
+        "Main entrance porch and G.E.S. H.A.L. signage photo",
+        "Science laboratory wing and side veranda photos",
+        "Courtyard and assembly ground photos"
+      ]
+    },
+    {
+      "id": "bcs-college",
+      "slug": "05-bcs-college",
+      "name": "BCS College (4-Month Chapter)",
+      "worldId": 5,
+      "provenance": "reference_informed_temporary",
+      "runtimeGlb": "/assets/institutions/05-bcs-college/runtime/model.glb",
+      "sourceGltf": "/assets/institutions/05-bcs-college/source/building-source.gltf",
+      "sourceSpec": "/assets/institutions/05-bcs-college/source/architecture-spec.json",
+      "glbBytes": 622760,
+      "triangleCount": 6384,
+      "meshParts": [
+        "05-bcs-college_plinth_stone",
+        "05-bcs-college_interior_tile",
+        "05-bcs-college_trim_stone",
+        "05-bcs-college_roof_accent",
+        "05-bcs-college_metal_railings",
+        "05-bcs-college_facade_wall",
+        "05-bcs-college_reflective_glass",
+        "05-bcs-college_mullion_dark",
+        "05-bcs-college_lab_accent",
+        "05-bcs-college_wood_furnishings",
+        "05-bcs-college_screen_glow"
+      ],
+      "bounds": {
+        "min": [
+          -9.825,
+          -0.098,
+          -6.74
+        ],
+        "max": [
+          9.825,
+          12.62,
+          12.925
+        ]
+      },
+      "rooms": [
+        {
+          "id": "bcs_lobby",
+          "name": "Counseling & Lobby",
+          "floor": "Ground",
+          "description": "Academic redirection desk and campus bulletin."
+        },
+        {
+          "id": "bcs_cslab",
+          "name": "BCS Computer Lab",
+          "floor": "Ground",
+          "description": "Workstations and whiteboard mapping engineering goals."
+        },
+        {
+          "id": "bcs_seminar",
+          "name": "Seminar Classroom",
+          "floor": "Ground",
+          "description": "Desks and career decision discussion area."
+        },
+        {
+          "id": "bcs_upper",
+          "name": "First Floor Study Deck",
+          "floor": "First",
+          "description": "Stairwell mezzanine overlooking the courtyard pavilion."
+        }
+      ],
+      "doors": [
+        {
+          "id": "bcs_main_door",
+          "label": "BCS College Glass Doors"
+        },
+        {
+          "id": "bcs_lab_door",
+          "label": "BCS CS Lab Door"
+        }
+      ],
+      "missingReferencePhotos": [
+        "Confirmed BCS College front facade photo",
+        "Main entrance board and campus gate photo",
+        "Computer science lab and seminar classroom photos"
+      ]
+    },
+    {
+      "id": "mcoerc",
+      "slug": "06-mcoerc-engineering",
+      "name": "Matoshri College of Engineering & Research Centre (MCOERC)",
+      "worldId": 6,
+      "provenance": "reference_informed_temporary",
+      "runtimeGlb": "/assets/institutions/06-mcoerc-engineering/runtime/model.glb",
+      "sourceGltf": "/assets/institutions/06-mcoerc-engineering/source/building-source.gltf",
+      "sourceSpec": "/assets/institutions/06-mcoerc-engineering/source/architecture-spec.json",
+      "glbBytes": 1468596,
+      "triangleCount": 15192,
+      "meshParts": [
+        "06-mcoerc-engineering_plinth_stone",
+        "06-mcoerc-engineering_interior_tile",
+        "06-mcoerc-engineering_trim_stone",
+        "06-mcoerc-engineering_roof_accent",
+        "06-mcoerc-engineering_metal_railings",
+        "06-mcoerc-engineering_facade_wall",
+        "06-mcoerc-engineering_reflective_glass",
+        "06-mcoerc-engineering_mullion_dark",
+        "06-mcoerc-engineering_lab_accent",
+        "06-mcoerc-engineering_wood_furnishings",
+        "06-mcoerc-engineering_screen_glow"
+      ],
+      "bounds": {
+        "min": [
+          -22.825,
+          -0.096,
+          -7.74
+        ],
+        "max": [
+          22.825,
+          16.42,
+          13.925
+        ]
+      },
+      "rooms": [
+        {
+          "id": "mcoerc_atrium",
+          "name": "Central Engineering Atrium",
+          "floor": "Ground",
+          "description": "Grand foyer, achievement board, and twin stair flight."
+        },
+        {
+          "id": "mcoerc_itlab",
+          "name": "IT Department Computer Lab",
+          "floor": "Ground",
+          "description": "Full-stack, Android Studio & Game Dev dual workstations."
+        },
+        {
+          "id": "mcoerc_library",
+          "name": "AI Research & Staff Wing",
+          "floor": "Ground",
+          "description": "Conference table, technical bookshelves, and research boards."
+        },
+        {
+          "id": "mcoerc_upper",
+          "name": "1st Floor Mezzanine Gallery",
+          "floor": "First",
+          "description": "Walkable upper corridor spanning all three bays."
+        }
+      ],
+      "doors": [
+        {
+          "id": "mcoerc_main_door",
+          "label": "MCOERC Grand Entrance"
+        },
+        {
+          "id": "mcoerc_it_door",
+          "label": "IT Lab Wing Door"
+        },
+        {
+          "id": "mcoerc_ai_door",
+          "label": "AI & Principal Wing Door"
+        }
+      ],
+      "missingReferencePhotos": [
+        "Direct front elevation of MCOERC main administrative & engineering block",
+        "Central entrance portico, emblem, and steps close-up",
+        "Side wing corridors, inner courtyard/quad, and rooftop dome/parapet view",
+        "IT Department computer lab, library, and seminar hall interiors"
+      ]
+    },
+    {
+      "id": "matoshri-nursing",
+      "slug": "07-matoshri-nursing",
+      "name": "Matoshri College of Nursing",
+      "worldId": 6,
+      "provenance": "reference_informed_temporary",
+      "runtimeGlb": "/assets/institutions/07-matoshri-nursing/runtime/model.glb",
+      "sourceGltf": "/assets/institutions/07-matoshri-nursing/source/building-source.gltf",
+      "sourceSpec": "/assets/institutions/07-matoshri-nursing/source/architecture-spec.json",
+      "glbBytes": 665212,
+      "triangleCount": 6816,
+      "meshParts": [
+        "07-matoshri-nursing_plinth_stone",
+        "07-matoshri-nursing_interior_tile",
+        "07-matoshri-nursing_trim_stone",
+        "07-matoshri-nursing_roof_accent",
+        "07-matoshri-nursing_metal_railings",
+        "07-matoshri-nursing_facade_wall",
+        "07-matoshri-nursing_reflective_glass",
+        "07-matoshri-nursing_mullion_dark",
+        "07-matoshri-nursing_lab_accent",
+        "07-matoshri-nursing_wood_furnishings",
+        "07-matoshri-nursing_screen_glow",
+        "07-matoshri-nursing_clinical_white"
+      ],
+      "bounds": {
+        "min": [
+          -9.825,
+          -0.098,
+          -8.74
+        ],
+        "max": [
+          9.825,
+          12.82,
+          14.925
+        ]
+      },
+      "rooms": [
+        {
+          "id": "nursing_reception",
+          "name": "Nursing Reception Desk",
+          "floor": "Ground",
+          "description": "Campus healthcare directory and clinical timetable."
+        },
+        {
+          "id": "nursing_ward",
+          "name": "Clinical Demonstration Ward",
+          "floor": "Ground",
+          "description": "Practice hospital beds, vitals carts, and nursing charts."
+        },
+        {
+          "id": "nursing_class",
+          "name": "Anatomy Lecture Room",
+          "floor": "Ground",
+          "description": "Study benches and anatomy diagram whiteboard."
+        },
+        {
+          "id": "nursing_upper",
+          "name": "1st Floor Nursing Hall",
+          "floor": "First",
+          "description": "Walkable upper corridor with railing."
+        }
+      ],
+      "doors": [
+        {
+          "id": "nursing_main_door",
+          "label": "Nursing Wing Entrance"
+        },
+        {
+          "id": "nursing_ward_door",
+          "label": "Clinical Ward Door"
+        }
+      ],
+      "missingReferencePhotos": [
+        "Front exterior elevation photo of Matoshri College of Nursing block",
+        "Entrance porch, signage board, and wheelchair ramp photo",
+        "Clinical skills ward and lecture hall interior photos"
+      ]
+    },
+    {
+      "id": "matoshri-pharmacy",
+      "slug": "08-matoshri-pharmacy",
+      "name": "Matoshri College of Pharmacy",
+      "worldId": 6,
+      "provenance": "reference_informed_temporary",
+      "runtimeGlb": "/assets/institutions/08-matoshri-pharmacy/runtime/model.glb",
+      "sourceGltf": "/assets/institutions/08-matoshri-pharmacy/source/building-source.gltf",
+      "sourceSpec": "/assets/institutions/08-matoshri-pharmacy/source/architecture-spec.json",
+      "glbBytes": 680212,
+      "triangleCount": 6972,
+      "meshParts": [
+        "08-matoshri-pharmacy_plinth_stone",
+        "08-matoshri-pharmacy_interior_tile",
+        "08-matoshri-pharmacy_trim_stone",
+        "08-matoshri-pharmacy_roof_accent",
+        "08-matoshri-pharmacy_metal_railings",
+        "08-matoshri-pharmacy_facade_wall",
+        "08-matoshri-pharmacy_reflective_glass",
+        "08-matoshri-pharmacy_mullion_dark",
+        "08-matoshri-pharmacy_lab_accent",
+        "08-matoshri-pharmacy_wood_furnishings",
+        "08-matoshri-pharmacy_screen_glow",
+        "08-matoshri-pharmacy_clinical_white"
+      ],
+      "bounds": {
+        "min": [
+          -9.825,
+          -0.098,
+          -8.74
+        ],
+        "max": [
+          9.825,
+          12.82,
+          14.925
+        ]
+      },
+      "rooms": [
+        {
+          "id": "pharm_reception",
+          "name": "Pharmacy Foyer & Dispensary",
+          "floor": "Ground",
+          "description": "Dispensing showcase counter and formulation notices."
+        },
+        {
+          "id": "pharm_lab",
+          "name": "Pharmaceutics Chemistry Lab",
+          "floor": "Ground",
+          "description": "Workbenches, reagent shelves, and glassware models."
+        },
+        {
+          "id": "pharm_class",
+          "name": "Pharmacology Seminar Room",
+          "floor": "Ground",
+          "description": "Academic desks and whiteboard."
+        },
+        {
+          "id": "pharm_upper",
+          "name": "1st Floor Research Corridor",
+          "floor": "First",
+          "description": "Walkable upper floor overlooking Matoshri Plaza."
+        }
+      ],
+      "doors": [
+        {
+          "id": "pharmacy_main_door",
+          "label": "Pharmacy Wing Entrance"
+        },
+        {
+          "id": "pharmacy_lab_door",
+          "label": "Pharmaceutics Lab Door"
+        }
+      ],
+      "missingReferencePhotos": [
+        "Front exterior elevation photo of Matoshri College of Pharmacy block",
+        "Entrance portico, wall signage, and campus courtyard view",
+        "Pharmaceutical chemistry lab and dispensary interior photos"
+      ]
+    }
+  ]
+}

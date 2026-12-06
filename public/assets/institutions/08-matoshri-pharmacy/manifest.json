@@ -1,0 +1,79 @@
+{
+  "id": "matoshri-pharmacy",
+  "slug": "08-matoshri-pharmacy",
+  "name": "Matoshri College of Pharmacy",
+  "worldId": 6,
+  "provenance": "reference_informed_temporary",
+  "runtimeGlb": "/assets/institutions/08-matoshri-pharmacy/runtime/model.glb",
+  "sourceGltf": "/assets/institutions/08-matoshri-pharmacy/source/building-source.gltf",
+  "sourceSpec": "/assets/institutions/08-matoshri-pharmacy/source/architecture-spec.json",
+  "glbBytes": 680212,
+  "triangleCount": 6972,
+  "meshParts": [
+    "08-matoshri-pharmacy_plinth_stone",
+    "08-matoshri-pharmacy_interior_tile",
+    "08-matoshri-pharmacy_trim_stone",
+    "08-matoshri-pharmacy_roof_accent",
+    "08-matoshri-pharmacy_metal_railings",
+    "08-matoshri-pharmacy_facade_wall",
+    "08-matoshri-pharmacy_reflective_glass",
+    "08-matoshri-pharmacy_mullion_dark",
+    "08-matoshri-pharmacy_lab_accent",
+    "08-matoshri-pharmacy_wood_furnishings",
+    "08-matoshri-pharmacy_screen_glow",
+    "08-matoshri-pharmacy_clinical_white"
+  ],
+  "bounds": {
+    "min": [
+      -9.825,
+      -0.098,
+      -8.74
+    ],
+    "max": [
+      9.825,
+      12.82,
+      14.925
+    ]
+  },
+  "rooms": [
+    {
+      "id": "pharm_reception",
+      "name": "Pharmacy Foyer & Dispensary",
+      "floor": "Ground",
+      "description": "Dispensing showcase counter and formulation notices."
+    },
+    {
+      "id": "pharm_lab",
+      "name": "Pharmaceutics Chemistry Lab",
+      "floor": "Ground",
+      "description": "Workbenches, reagent shelves, and glassware models."
+    },
+    {
+      "id": "pharm_class",
+      "name": "Pharmacology Seminar Room",
+      "floor": "Ground",
+      "description": "Academic desks and whiteboard."
+    },
+    {
+      "id": "pharm_upper",
+      "name": "1st Floor Research Corridor",
+      "floor": "First",
+      "description": "Walkable upper floor overlooking Matoshri Plaza."
+    }
+  ],
+  "doors": [
+    {
+      "id": "pharmacy_main_door",
+      "label": "Pharmacy Wing Entrance"
+    },
+    {
+      "id": "pharmacy_lab_door",
+      "label": "Pharmaceutics Lab Door"
+    }
+  ],
+  "missingReferencePhotos": [
+    "Front exterior elevation photo of Matoshri College of Pharmacy block",
+    "Entrance portico, wall signage, and campus courtyard view",
+    "Pharmaceutical chemistry lab and dispensary interior photos"
+  ]
+}

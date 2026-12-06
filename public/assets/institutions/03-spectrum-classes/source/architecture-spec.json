@@ -1,0 +1,82 @@
+{
+  "id": "spectrum",
+  "worldId": 3,
+  "name": "Spectrum Classes",
+  "address": "Nashik Coaching Hub (Select Branch in Map)",
+  "provenance": "reference_informed_temporary",
+  "provenanceNote": "Newly built urban commercial coaching building GLB model. Exact branch facade awaits branch confirmation & photo reference.",
+  "architecturalBasis": "Contemporary urban concrete-and-glass coaching complex with double-height glazed storefront entrance, reception desk, ground lecture room, and walkable upper study hall.",
+  "missingReferencePhotos": [
+    "Confirmed Nashik branch front street photo",
+    "Building fascia signage & staircase lobby photo",
+    "Lecture hall seating and whiteboard layout photo"
+  ],
+  "spec": {
+    "w": 18,
+    "d": 12,
+    "h": 10.2,
+    "floors": 2,
+    "doorWidth": 4,
+    "baseElevation": 0.36,
+    "facadeColorHex": 9741240,
+    "trimColorHex": 14870768,
+    "roofColorHex": 988970,
+    "accentHex": "#38bdf8",
+    "glassTintHex": 959977,
+    "roofStyle": "modern_canopy",
+    "hasRamp": true,
+    "hasPorchSteps": true,
+    "hasPortico": true,
+    "hasUpperFloorWalkable": true
+  },
+  "doors": [
+    {
+      "id": "spec_main_door",
+      "label": "Spectrum Entrance Doors",
+      "localX": 0,
+      "localZ": 6,
+      "width": 3.8,
+      "height": 3.2,
+      "baseElevation": 0.36,
+      "wallYaw": 0,
+      "style": "double_glass"
+    },
+    {
+      "id": "spec_study_door",
+      "label": "Doubt & Study Room Door",
+      "localX": -3.4,
+      "localZ": -0.2,
+      "width": 1.8,
+      "height": 2.6,
+      "baseElevation": 0.36,
+      "wallYaw": 1.5707963267948966,
+      "style": "single_panel"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "spec_reception",
+      "name": "Counseling & Reception Desk",
+      "floor": "Ground",
+      "description": "Admissions counter and schedule bulletin."
+    },
+    {
+      "id": "spec_lecture",
+      "name": "11th Std Physics & Maths Hall",
+      "floor": "Ground",
+      "description": "Tiered study benches and wide marker whiteboard."
+    },
+    {
+      "id": "spec_study",
+      "name": "JavaScript & Doubt Corner",
+      "floor": "Ground",
+      "description": "Quiet desk cluster with self-study references."
+    },
+    {
+      "id": "spec_upper",
+      "name": "2nd Floor Lecture Gallery",
+      "floor": "First",
+      "description": "Walkable upper floor reached by internal stairwell."
+    }
+  ]
+}

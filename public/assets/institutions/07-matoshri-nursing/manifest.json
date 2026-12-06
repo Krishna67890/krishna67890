@@ -1,0 +1,79 @@
+{
+  "id": "matoshri-nursing",
+  "slug": "07-matoshri-nursing",
+  "name": "Matoshri College of Nursing",
+  "worldId": 6,
+  "provenance": "reference_informed_temporary",
+  "runtimeGlb": "/assets/institutions/07-matoshri-nursing/runtime/model.glb",
+  "sourceGltf": "/assets/institutions/07-matoshri-nursing/source/building-source.gltf",
+  "sourceSpec": "/assets/institutions/07-matoshri-nursing/source/architecture-spec.json",
+  "glbBytes": 665212,
+  "triangleCount": 6816,
+  "meshParts": [
+    "07-matoshri-nursing_plinth_stone",
+    "07-matoshri-nursing_interior_tile",
+    "07-matoshri-nursing_trim_stone",
+    "07-matoshri-nursing_roof_accent",
+    "07-matoshri-nursing_metal_railings",
+    "07-matoshri-nursing_facade_wall",
+    "07-matoshri-nursing_reflective_glass",
+    "07-matoshri-nursing_mullion_dark",
+    "07-matoshri-nursing_lab_accent",
+    "07-matoshri-nursing_wood_furnishings",
+    "07-matoshri-nursing_screen_glow",
+    "07-matoshri-nursing_clinical_white"
+  ],
+  "bounds": {
+    "min": [
+      -9.825,
+      -0.098,
+      -8.74
+    ],
+    "max": [
+      9.825,
+      12.82,
+      14.925
+    ]
+  },
+  "rooms": [
+    {
+      "id": "nursing_reception",
+      "name": "Nursing Reception Desk",
+      "floor": "Ground",
+      "description": "Campus healthcare directory and clinical timetable."
+    },
+    {
+      "id": "nursing_ward",
+      "name": "Clinical Demonstration Ward",
+      "floor": "Ground",
+      "description": "Practice hospital beds, vitals carts, and nursing charts."
+    },
+    {
+      "id": "nursing_class",
+      "name": "Anatomy Lecture Room",
+      "floor": "Ground",
+      "description": "Study benches and anatomy diagram whiteboard."
+    },
+    {
+      "id": "nursing_upper",
+      "name": "1st Floor Nursing Hall",
+      "floor": "First",
+      "description": "Walkable upper corridor with railing."
+    }
+  ],
+  "doors": [
+    {
+      "id": "nursing_main_door",
+      "label": "Nursing Wing Entrance"
+    },
+    {
+      "id": "nursing_ward_door",
+      "label": "Clinical Ward Door"
+    }
+  ],
+  "missingReferencePhotos": [
+    "Front exterior elevation photo of Matoshri College of Nursing block",
+    "Entrance porch, signage board, and wheelchair ramp photo",
+    "Clinical skills ward and lecture hall interior photos"
+  ]
+}
